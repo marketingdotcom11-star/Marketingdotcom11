@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Social Media Marketing (SMM) | MARKETING.dotcom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* GOLD BACKGROUND EFFECT */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#d4af37;
+    filter:blur(180px);
+    top:-200px;
+    left:-100px;
+    opacity:0.15;
+    z-index:-1;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#f5d76e;
+    filter:blur(180px);
+    bottom:-150px;
+    right:-100px;
+    opacity:0.12;
+    z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(15,15,15,0.95);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(212,175,55,0.2);
+}
+
+.logo{
+    color:#f5d76e;
+    font-size:28px;
+    font-weight:700;
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+    padding:12px 28px;
+    border:none;
+    border-radius:50px;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    color:black;
+    background:linear-gradient(135deg,#d4af37,#f5d76e);
+    box-shadow:0 0 20px rgba(212,175,55,0.35);
+    transition:0.4s;
+}
+
+.back-btn:hover{
+    transform:translateY(-5px);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:160px 8% 80px;
+}
+
+.hero-content{
+    max-width:900px;
+}
+
+.hero-content i{
+    font-size:80px;
+    color:#f5d76e;
+    margin-bottom:30px;
+}
+
+.hero-content h1{
+    font-size:65px;
+    margin-bottom:25px;
+    line-height:1.2;
+}
+
+.hero-content span{
+    background:linear-gradient(to right,#d4af37,#f5d76e);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-content p{
+    color:#d6d6d6;
+    font-size:18px;
+    line-height:1.9;
+    margin-bottom:40px;
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:70px;
+    font-weight:800;
+}
+
+.section-title span{
+    background:linear-gradient(to right,#d4af37,#f5d76e);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.service-box{
+    background:rgba(20,20,20,0.95);
+    border:1px solid rgba(212,175,55,0.15);
+    padding:40px 30px;
+    border-radius:30px;
+    transition:0.4s;
+    text-align:center;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(212,175,55,0.3);
+}
+
+.service-box i{
+    font-size:45px;
+    color:#f5d76e;
+    margin-bottom:20px;
+}
+
+.service-box h3{
+    font-size:24px;
+    margin-bottom:18px;
+    color:#f5d76e;
+}
+
+.service-box p{
+    color:#d6d6d6;
+    line-height:1.8;
+}
+
+/* WHY CHOOSE US */
+
+.why-us{
+    padding:80px 8%;
+}
+
+.why-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:35px;
+}
+
+.why-box{
+    background:rgba(20,20,20,0.95);
+    border-radius:30px;
+    padding:40px;
+    border:1px solid rgba(212,175,55,0.15);
+}
+
+.why-box h2{
+    color:#f5d76e;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.why-box ul{
+    padding-left:20px;
+}
+
+.why-box ul li{
+    margin-bottom:15px;
+    color:#d6d6d6;
+    line-height:1.7;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    background:linear-gradient(135deg,#d4af37,#f5d76e);
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px rgba(212,175,55,0.5);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:35px 8%;
+    border-top:1px solid rgba(212,175,55,0.15);
+    color:#c9b26b;
+    margin-top:60px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero-content h1{
+        font-size:45px;
+    }
+
+    .section-title{
+        font-size:38px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">MARKETING.dotcom</div>
+
+    <a href="Marketing.html" class="back-btn">
+        Back To Home
+    </a>
+
+</nav>
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <i class="fa-solid fa-bullhorn"></i>
+
+        <h1>
+            SOCIAL MEDIA <span>MARKETING (SMM)</span>
+        </h1>
+
+        <p>
+            We help businesses build a powerful online presence through
+            strategic social media marketing solutions. From content creation
+            to audience engagement and paid campaigns, we help brands grow,
+            increase visibility and generate quality leads across all social
+            media platforms.
+        </p>
+
+        <a href="https://wa.me/919677525402" class="btn">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+<!-- SERVICES -->
+
+<section class="services">
+
+    <h2 class="section-title">
+        Our <span>SMM Services</span>
+    </h2>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+            <i class="fa-brands fa-instagram"></i>
+            <h3>Instagram Marketing</h3>
+            <p>
+                Professional Instagram growth strategies, reels creation,
+                engagement boosting and audience targeting.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-brands fa-facebook-f"></i>
+            <h3>Facebook Marketing</h3>
+            <p>
+                High-performing Facebook campaigns designed to increase
+                reach, leads and customer engagement.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-brands fa-linkedin-in"></i>
+            <h3>LinkedIn Branding</h3>
+            <p>
+                Build professional brand authority and connect with
+                valuable business audiences through LinkedIn marketing.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-pen-nib"></i>
+            <h3>Content Strategy</h3>
+            <p>
+                Creative content planning, graphics, captions and
+                engaging campaigns tailored for your business.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Paid Promotions</h3>
+            <p>
+                Result-driven paid advertising campaigns to increase
+                brand awareness, leads and sales conversions.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-users"></i>
+            <h3>Audience Engagement</h3>
+            <p>
+                Improve audience interaction and build loyal customer
+                relationships through active engagement strategies.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="why-us">
+
+    <div class="why-container">
+
+        <div class="why-box">
+
+            <h2>Why Choose Us?</h2>
+
+            <ul>
+                <li>Creative and modern marketing strategies</li>
+                <li>Professional content creation team</li>
+                <li>Business-focused marketing solutions</li>
+                <li>Affordable social media packages</li>
+                <li>Dedicated customer support</li>
+                <li>Results-driven advertising campaigns</li>
+            </ul>
+
+        </div>
+
+        <div class="why-box">
+
+            <h2>Our Goal</h2>
+
+            <p style="color:#d6d6d6; line-height:1.9;">
+                Our mission is to help businesses grow digitally by creating
+                powerful social media campaigns that increase visibility,
+                engagement and sales. We focus on delivering premium quality
+                marketing services that help brands stand out in the online world.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 MARKETING.dotcom | Social Media Marketing Services
+</footer>
+
+</body>
+</html>

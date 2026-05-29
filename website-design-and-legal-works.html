@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WEBSITE DESIGNING & LEGAL WORKS | MARKETING.dotcom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* GOLD GLOW EFFECT */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#d4af37;
+    filter:blur(180px);
+    top:-200px;
+    left:-100px;
+    opacity:0.15;
+    z-index:-1;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#f5d76e;
+    filter:blur(180px);
+    bottom:-150px;
+    right:-100px;
+    opacity:0.12;
+    z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    background:rgba(15,15,15,0.95);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(212,175,55,0.2);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#f5d76e;
+}
+
+/* BACK BUTTON */
+
+.back-btn{
+    padding:12px 28px;
+    border:none;
+    border-radius:50px;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    color:black;
+    background:linear-gradient(135deg,#d4af37,#f5d76e);
+    box-shadow:0 0 20px rgba(212,175,55,0.35);
+    transition:0.4s;
+}
+
+.back-btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px rgba(212,175,55,0.5);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:170px 8% 100px;
+}
+
+.hero-content{
+    max-width:950px;
+}
+
+.hero-content i{
+    font-size:85px;
+    color:#f5d76e;
+    margin-bottom:30px;
+}
+
+.hero-content h1{
+    font-size:65px;
+    line-height:1.2;
+    margin-bottom:25px;
+}
+
+.hero-content span{
+    background:linear-gradient(to right,#d4af37,#f5d76e);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-content p{
+    color:#d6d6d6;
+    font-size:18px;
+    line-height:1.9;
+    margin-bottom:40px;
+}
+
+/* SERVICES */
+
+.services{
+    padding:80px 8%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:50px;
+    margin-bottom:70px;
+    font-weight:800;
+}
+
+.section-title span{
+    background:linear-gradient(to right,#d4af37,#f5d76e);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.service-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:35px;
+}
+
+.service-box{
+    background:rgba(20,20,20,0.95);
+    border:1px solid rgba(212,175,55,0.15);
+    border-radius:30px;
+    padding:40px 30px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(212,175,55,0.3);
+}
+
+.service-box i{
+    font-size:45px;
+    color:#f5d76e;
+    margin-bottom:20px;
+}
+
+.service-box h3{
+    font-size:24px;
+    color:#f5d76e;
+    margin-bottom:18px;
+}
+
+.service-box p{
+    color:#d6d6d6;
+    line-height:1.8;
+}
+
+/* LEGAL SERVICES */
+
+.legal-services{
+    padding:80px 8%;
+}
+
+.legal-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:35px;
+}
+
+.legal-box{
+    background:rgba(20,20,20,0.95);
+    border:1px solid rgba(212,175,55,0.15);
+    padding:45px 35px;
+    border-radius:30px;
+    transition:0.4s;
+}
+
+.legal-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(212,175,55,0.3);
+}
+
+.legal-box h2{
+    color:#f5d76e;
+    font-size:30px;
+    margin-bottom:25px;
+}
+
+.legal-box ul{
+    padding-left:20px;
+}
+
+.legal-box ul li{
+    color:#d6d6d6;
+    margin-bottom:15px;
+    line-height:1.7;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    color:black;
+    font-weight:600;
+    background:linear-gradient(135deg,#d4af37,#f5d76e);
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-5px);
+    box-shadow:0 0 30px rgba(212,175,55,0.5);
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:35px 8%;
+    border-top:1px solid rgba(212,175,55,0.15);
+    color:#c9b26b;
+    margin-top:60px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    nav{
+        padding:15px 5%;
+    }
+
+    .logo{
+        font-size:22px;
+    }
+
+    .back-btn{
+        padding:10px 22px;
+        font-size:14px;
+    }
+
+    .hero-content h1{
+        font-size:45px;
+    }
+
+    .section-title{
+        font-size:38px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">MARKETING.dotcom</div>
+
+    <a href="Marketing.html" class="back-btn">
+        Back To Home
+    </a>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <i class="fa-solid fa-laptop-code"></i>
+
+        <h1>
+            WEBSITE DESIGNING &
+            <span>LEGAL WORKS</span>
+        </h1>
+
+        <p>
+            We provide premium website designing solutions and professional
+            legal business services to help businesses build a strong digital
+            identity and maintain proper legal documentation with ease.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- WEBSITE SERVICES -->
+
+<section class="services">
+
+    <h2 class="section-title">
+        Website <span>Services</span>
+    </h2>
+
+    <div class="service-grid">
+
+        <div class="service-box">
+            <i class="fa-solid fa-globe"></i>
+            <h3>Website Designing</h3>
+            <p>
+                Modern responsive websites with premium UI/UX design
+                tailored for your business.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-code"></i>
+            <h3>Web Development</h3>
+            <p>
+                Professional web application development with fast,
+                secure and scalable solutions.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-mobile-screen"></i>
+            <h3>Responsive Design</h3>
+            <p>
+                Mobile-friendly websites that work perfectly across
+                all devices and screen sizes.
+            </p>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Website Maintenance</h3>
+            <p>
+                Complete maintenance, updates and technical support
+                for smooth website performance.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- LEGAL WORKS -->
+
+<section class="legal-services">
+
+    <h2 class="section-title">
+        Legal <span>Services</span>
+    </h2>
+
+    <div class="legal-container">
+
+        <div class="legal-box">
+
+            <h2>Business Registration</h2>
+
+            <ul>
+                <li>DOC Registration</li>
+                <li>GST Registration</li>
+                <li>Business License Support</li>
+                <li>Company Documentation</li>
+            </ul>
+
+        </div>
+
+        <div class="legal-box">
+
+            <h2>Financial & Legal Support</h2>
+
+            <ul>
+                <li>IT Filing Services</li>
+                <li>Legal Documentation</li>
+                <li>Business Compliance Support</li>
+                <li>Professional Consultation</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 MARKETING.dotcom | Website Designing & Legal Works
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Paid Advertising | MARKETING.dotcom</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* GOLD GLOW */
+
+body::before{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#d4af37;
+    filter:blur(180px);
+    top:-200px;
+    left:-100px;
+    opacity:0.18;
+    z-index:-1;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#f5d76e;
+    filter:blur(180px);
+    bottom:-150px;
+    right:-100px;
+    opacity:0.15;
+    z-index:-1;
+}
+
+/* NAVBAR */
+
+nav{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    backdrop-filter:blur(14px);
+    background:rgba(15,15,15,0.92);
+    border-bottom:1px solid rgba(212,175,55,0.15);
+}
+
+.logo{
+    color:#f5d76e;
+    font-size:28px;
+    font-weight:700;
+}
+
+.back-btn{
+    padding:12px 28px;
+    border:none;
+    border-radius:50px;
+    font-size:15px;
+    font-weight:600;
+    text-decoration:none;
+    color:black;
+    background:linear-gradient(135deg,#d4af37,#f5d76e);
+    box-shadow:0 0 20px rgba(212,175,55,0.35);
+    transition:0.4s;
+}
+
+.back-btn:hover{
+    transform:translateY(-5px);
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:60px;
+    padding:180px 8% 100px;
+    flex-wrap:wrap;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text i{
+    font-size:80px;
+    color:#f5d76e;
+    margin-bottom:30px;
+}
+
+.hero-text h1{
+    font-size:70px;
+    line-height:1.2;
+    margin-bottom:25px;
+    font-weight:800;
+}
+
+.hero-text span{
+    background:linear-gradient(to right,#d4af37,#f5d76e);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero-text p{
+    color:#d6d6d6;
+    line-height:2;
+    font-size:18px;
+    margin-bottom:35px;
+    max-width:700px;
+}
+
+/* SERVICES */
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.service-box{
+    background:rgba(20,20,20,0.95);
+    border:1px solid rgba(212,175,55,0.15);
+    border-radius:30px;
+    padding:35px;
+    transition:0.4s;
+}
+
+.service-box:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 35px rgba(212,175,55,0.35);
+}
+
+.service-box i{
+    font-size:40px;
+    color:#f5d76e;
+    margin-bottom:20px;
+}
+
+.service-box h3{
+    font-size:24px;
+    margin-bottom:15px;
+    color:#f5d76e;
+}
+
+.service-box p{
+    color:#d6d6d6;
+    line-height:1.8;
+    font-size:15px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:35px 8%;
+    border-top:1px solid rgba(212,175,55,0.15);
+    color:#c9b26b;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:150px;
+    }
+
+    .hero-text h1{
+        font-size:48px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+    <div class="logo">
+        MARKETING.dotcom
+    </div>
+     <a href="Marketing.html" class="back-btn">
+        Back To Home
+    </a>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <h1>
+            Powerful <span>Paid Advertising</span>
+        </h1>
+
+        <p>
+            We create high-converting paid advertising campaigns that help
+            businesses generate more leads, sales and brand awareness.
+            Our expert team focuses on strategic advertising methods to
+            maximize your business growth and online reach.
+        </p>
+
+        <div class="services">
+
+            <div class="service-box">
+                <i class="fa-brands fa-facebook"></i>
+                <h3>Facebook Ads</h3>
+                <p>
+                    Professional Facebook ad campaigns designed
+                    to increase engagement and sales.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <i class="fa-brands fa-instagram"></i>
+                <h3>Instagram Ads</h3>
+                <p>
+                    Creative Instagram promotions and sponsored
+                    ads to reach your target audience.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <i class="fa-brands fa-google"></i>
+                <h3>Google Ads</h3>
+                <p>
+                    Search and display ads that improve visibility
+                    and bring high-quality traffic.
+                </p>
+            </div>
+
+            <div class="service-box">
+                <i class="fa-solid fa-bullhorn"></i>
+                <h3>Brand Promotions</h3>
+                <p>
+                    Smart advertising strategies for business
+                    branding, product launches and promotions.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    © 2026 MARKETING.dotcom | Paid Advertising Services
+</footer>
+
+</body>
+</html>
